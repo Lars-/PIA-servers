@@ -1,7 +1,7 @@
 # PIA Servers
 This repository contains an automatically updated list of all Private Internet Access servers.
 
-![Servers](https://img.shields.io/badge/servers-3250-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--04%2010%3A00%20CET-brightgreen)
+![Servers](https://img.shields.io/badge/servers-3214-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--04%2011%3A01%20CET-brightgreen)
 
 <a href="https://www.buymeacoffee.com/Lars-" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png" alt="Buy Me A Coffee" height="60" style="height: 60px !important;width: 217px !important;" ></a>
 
@@ -50,7 +50,7 @@ Bulgaria | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Bulgaria
 CA Montreal | [458](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Montreal)
 CA Ontario | [14](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Ontario)
 CA Toronto | [18](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Toronto)
-CA Vancouver | [26](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Vancouver)
+CA Vancouver | [10](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Vancouver)
 Cambodia | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Cambodia)
 China | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/China)
 Cyprus | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Cyprus)
@@ -88,7 +88,7 @@ Monaco | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Monaco)
 Mongolia | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Mongolia)
 Montenegro | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Montenegro)
 Morocco | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Morocco)
-Netherlands | [840](https://github.com/Lars-/PIA-servers/tree/master/regions/Netherlands)
+Netherlands | [837](https://github.com/Lars-/PIA-servers/tree/master/regions/Netherlands)
 New Zealand | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/New%20Zealand)
 Nigeria | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/Nigeria)
 Norway | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/Norway)
@@ -117,14 +117,14 @@ United Arab Emirates | [4](https://github.com/Lars-/PIA-servers/tree/master/regi
 US Atlanta | [15](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Atlanta)
 US California | [45](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20California)
 US Chicago | [13](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Chicago)
-US Denver | [25](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Denver)
+US Denver | [11](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Denver)
 US East | [584](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20East)
 US Florida | [18](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Florida)
 US Houston | [6](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Houston)
 US Las Vegas | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Las%20Vegas)
-US New York | [444](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20New%20York)
+US New York | [443](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20New%20York)
 US Seattle | [16](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Seattle)
-US Silicon Valley | [16](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Silicon%20Valley)
+US Silicon Valley | [13](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Silicon%20Valley)
 US Texas | [34](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Texas)
 US Washington Dc | [5](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Washington%20Dc)
 US West | [6](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20West)
@@ -234,7 +234,7 @@ BE Streaming Optimized | [6](https://github.com/Lars-/PIA-servers/tree/master/re
 KR Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/KR%20Streaming%20Optimized)
 NZ Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/NZ%20Streaming%20Optimized)
 MX Streaming Optimized | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/MX%20Streaming%20Optimized)
-PL Streaming Optimized | [5](https://github.com/Lars-/PIA-servers/tree/master/regions/PL%20Streaming%20Optimized)
+PL Streaming Optimized | [6](https://github.com/Lars-/PIA-servers/tree/master/regions/PL%20Streaming%20Optimized)
 AR Streaming Optimized | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/AR%20Streaming%20Optimized)
 IL Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/IL%20Streaming%20Optimized)
 ZA Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/ZA%20Streaming%20Optimized)
