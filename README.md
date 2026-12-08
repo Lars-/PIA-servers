@@ -1,7 +1,7 @@
 # PIA Servers
 This repository contains an automatically updated list of all Private Internet Access servers.
 
-![Servers](https://img.shields.io/badge/servers-1823-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--08%2015%3A01%20CET-brightgreen)
+![Servers](https://img.shields.io/badge/servers-1809-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--08%2016%3A01%20CET-brightgreen)
 
 <a href="https://www.buymeacoffee.com/Lars-" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png" alt="Buy Me A Coffee" height="60" style="height: 60px !important;width: 217px !important;" ></a>
 
@@ -47,7 +47,7 @@ Bangladesh | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Bangla
 Belgium | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/Belgium)
 Brazil | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/Brazil)
 Bulgaria | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Bulgaria)
-CA Montreal | [355](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Montreal)
+CA Montreal | [344](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Montreal)
 CA Ontario | [14](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Ontario)
 CA Toronto | [18](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Toronto)
 CA Vancouver | [10](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Vancouver)
@@ -118,7 +118,7 @@ US Atlanta | [15](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20
 US California | [18](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20California)
 US Chicago | [13](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Chicago)
 US Denver | [8](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Denver)
-US East | [552](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20East)
+US East | [551](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20East)
 US Florida | [17](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Florida)
 US Houston | [6](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Houston)
 US Las Vegas | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Las%20Vegas)
@@ -229,7 +229,7 @@ AT Streaming Optimized | [0](https://github.com/Lars-/PIA-servers/tree/master/re
 FR Streaming Optimized | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/FR%20Streaming%20Optimized)
 ES Streaming Optimized | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/ES%20Streaming%20Optimized)
 SG Streaming Optimized | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/SG%20Streaming%20Optimized)
-BR Streaming Optimized | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/BR%20Streaming%20Optimized)
+BR Streaming Optimized | [0](https://github.com/Lars-/PIA-servers/tree/master/regions/BR%20Streaming%20Optimized)
 BE Streaming Optimized | [6](https://github.com/Lars-/PIA-servers/tree/master/regions/BE%20Streaming%20Optimized)
 KR Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/KR%20Streaming%20Optimized)
 NZ Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/NZ%20Streaming%20Optimized)
