@@ -1,7 +1,7 @@
 # PIA Servers
 This repository contains an automatically updated list of all Private Internet Access servers.
 
-![Servers](https://img.shields.io/badge/servers-1667-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--09%2011%3A01%20CET-brightgreen)
+![Servers](https://img.shields.io/badge/servers-1666-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--09%2012%3A01%20CET-brightgreen)
 
 <a href="https://www.buymeacoffee.com/Lars-" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png" alt="Buy Me A Coffee" height="60" style="height: 60px !important;width: 217px !important;" ></a>
 
@@ -47,7 +47,7 @@ Bangladesh | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Bangla
 Belgium | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/Belgium)
 Brazil | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/Brazil)
 Bulgaria | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Bulgaria)
-CA Montreal | [239](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Montreal)
+CA Montreal | [236](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Montreal)
 CA Ontario | [14](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Ontario)
 CA Toronto | [18](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Toronto)
 CA Vancouver | [10](https://github.com/Lars-/PIA-servers/tree/master/regions/CA%20Vancouver)
@@ -73,7 +73,7 @@ Ireland | [7](https://github.com/Lars-/PIA-servers/tree/master/regions/Ireland)
 Isle Of Man | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Isle%20Of%20Man)
 Israel | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/Israel)
 Italy | [6](https://github.com/Lars-/PIA-servers/tree/master/regions/Italy)
-Japan | [5](https://github.com/Lars-/PIA-servers/tree/master/regions/Japan)
+Japan | [10](https://github.com/Lars-/PIA-servers/tree/master/regions/Japan)
 Kazakhstan | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Kazakhstan)
 Latvia | [5](https://github.com/Lars-/PIA-servers/tree/master/regions/Latvia)
 Liechtenstein | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Liechtenstein)
@@ -118,7 +118,7 @@ US Atlanta | [15](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20
 US California | [18](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20California)
 US Chicago | [13](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Chicago)
 US Denver | [8](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Denver)
-US East | [517](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20East)
+US East | [514](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20East)
 US Florida | [17](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Florida)
 US Houston | [6](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Houston)
 US Las Vegas | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Las%20Vegas)
