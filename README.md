@@ -1,7 +1,7 @@
 # PIA Servers
 This repository contains an automatically updated list of all Private Internet Access servers.
 
-![Servers](https://img.shields.io/badge/servers-866-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--14%2015%3A01%20CET-brightgreen)
+![Servers](https://img.shields.io/badge/servers-867-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--14%2016%3A01%20CET-brightgreen)
 
 <a href="https://www.buymeacoffee.com/Lars-" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png" alt="Buy Me A Coffee" height="60" style="height: 60px !important;width: 217px !important;" ></a>
 
@@ -245,7 +245,7 @@ TW Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/re
 SK Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/SK%20Streaming%20Optimized)
 CL Streaming Optimized | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/CL%20Streaming%20Optimized)
 LU Streaming Optimized | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/LU%20Streaming%20Optimized)
-RS Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/RS%20Streaming%20Optimized)
+RS Streaming Optimized | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/RS%20Streaming%20Optimized)
 RO Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/RO%20Streaming%20Optimized)
 ES Madrid | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/ES%20Madrid)
 
