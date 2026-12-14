@@ -1,7 +1,7 @@
 # PIA Servers
 This repository contains an automatically updated list of all Private Internet Access servers.
 
-![Servers](https://img.shields.io/badge/servers-865-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--14%2012%3A01%20CET-brightgreen)
+![Servers](https://img.shields.io/badge/servers-866-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--14%2013%3A01%20CET-brightgreen)
 
 <a href="https://www.buymeacoffee.com/Lars-" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png" alt="Buy Me A Coffee" height="60" style="height: 60px !important;width: 217px !important;" ></a>
 
@@ -226,7 +226,7 @@ US Brooklyn | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20
 Uzbekistan | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Uzbekistan)
 CH Streaming Optimized | [5](https://github.com/Lars-/PIA-servers/tree/master/regions/CH%20Streaming%20Optimized)
 AT Streaming Optimized | [0](https://github.com/Lars-/PIA-servers/tree/master/regions/AT%20Streaming%20Optimized)
-FR Streaming Optimized | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/FR%20Streaming%20Optimized)
+FR Streaming Optimized | [5](https://github.com/Lars-/PIA-servers/tree/master/regions/FR%20Streaming%20Optimized)
 ES Streaming Optimized | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/ES%20Streaming%20Optimized)
 SG Streaming Optimized | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/SG%20Streaming%20Optimized)
 BR Streaming Optimized | [0](https://github.com/Lars-/PIA-servers/tree/master/regions/BR%20Streaming%20Optimized)
