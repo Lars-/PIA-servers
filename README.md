@@ -1,7 +1,7 @@
 # PIA Servers
 This repository contains an automatically updated list of all Private Internet Access servers.
 
-![Servers](https://img.shields.io/badge/servers-874-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--16%2014%3A01%20CET-brightgreen)
+![Servers](https://img.shields.io/badge/servers-876-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--16%2015%3A01%20CET-brightgreen)
 
 <a href="https://www.buymeacoffee.com/Lars-" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png" alt="Buy Me A Coffee" height="60" style="height: 60px !important;width: 217px !important;" ></a>
 
@@ -66,7 +66,7 @@ Georgia | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Georgia)
 Greece | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Greece)
 Greenland | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/Greenland)
 Hong Kong | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Hong%20Kong)
-Hungary | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/Hungary)
+Hungary | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/Hungary)
 Iceland | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/Iceland)
 India | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/India)
 Ireland | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/Ireland)
@@ -238,7 +238,7 @@ PL Streaming Optimized | [4](https://github.com/Lars-/PIA-servers/tree/master/re
 AR Streaming Optimized | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/AR%20Streaming%20Optimized)
 IL Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/IL%20Streaming%20Optimized)
 ZA Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/ZA%20Streaming%20Optimized)
-HU Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/HU%20Streaming%20Optimized)
+HU Streaming Optimized | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/HU%20Streaming%20Optimized)
 LT Streaming Optimized | [0](https://github.com/Lars-/PIA-servers/tree/master/regions/LT%20Streaming%20Optimized)
 PT Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/PT%20Streaming%20Optimized)
 TW Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/TW%20Streaming%20Optimized)
