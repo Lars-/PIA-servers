@@ -1,7 +1,7 @@
 # PIA Servers
 This repository contains an automatically updated list of all Private Internet Access servers.
 
-![Servers](https://img.shields.io/badge/servers-880-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--17%2015%3A01%20CET-brightgreen)
+![Servers](https://img.shields.io/badge/servers-884-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--17%2016%3A01%20CET-brightgreen)
 
 <a href="https://www.buymeacoffee.com/Lars-" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png" alt="Buy Me A Coffee" height="60" style="height: 60px !important;width: 217px !important;" ></a>
 
@@ -105,7 +105,7 @@ Slovakia | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Slovakia
 South Africa | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/South%20Africa)
 Spain | [5](https://github.com/Lars-/PIA-servers/tree/master/regions/Spain)
 Sri Lanka | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Sri%20Lanka)
-Sweden | [10](https://github.com/Lars-/PIA-servers/tree/master/regions/Sweden)
+Sweden | [13](https://github.com/Lars-/PIA-servers/tree/master/regions/Sweden)
 Switzerland | [11](https://github.com/Lars-/PIA-servers/tree/master/regions/Switzerland)
 Taiwan | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Taiwan)
 Turkey | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Turkey)
@@ -248,7 +248,7 @@ LU Streaming Optimized | [2](https://github.com/Lars-/PIA-servers/tree/master/re
 RS Streaming Optimized | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/RS%20Streaming%20Optimized)
 RO Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/RO%20Streaming%20Optimized)
 ES Madrid | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/ES%20Madrid)
-SE Stockholm | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/SE%20Stockholm)
+SE Stockholm | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/SE%20Stockholm)
 
 
 ## Disclaimer
