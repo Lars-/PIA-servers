@@ -1,7 +1,7 @@
 # PIA Servers
 This repository contains an automatically updated list of all Private Internet Access servers.
 
-![Servers](https://img.shields.io/badge/servers-889-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--18%2012%3A01%20CET-brightgreen)
+![Servers](https://img.shields.io/badge/servers-888-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--18%2013%3A01%20CET-brightgreen)
 
 <a href="https://www.buymeacoffee.com/Lars-" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png" alt="Buy Me A Coffee" height="60" style="height: 60px !important;width: 217px !important;" ></a>
 
@@ -38,7 +38,7 @@ Algeria | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Algeria)
 Andorra | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/Andorra)
 Argentina | [5](https://github.com/Lars-/PIA-servers/tree/master/regions/Argentina)
 Armenia | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Armenia)
-AU Melbourne | [11](https://github.com/Lars-/PIA-servers/tree/master/regions/AU%20Melbourne)
+AU Melbourne | [12](https://github.com/Lars-/PIA-servers/tree/master/regions/AU%20Melbourne)
 AU Perth | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/AU%20Perth)
 AU Sydney | [5](https://github.com/Lars-/PIA-servers/tree/master/regions/AU%20Sydney)
 Austria | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/Austria)
@@ -94,7 +94,7 @@ Nigeria | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/Nigeria)
 Norway | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/Norway)
 Panama | [6](https://github.com/Lars-/PIA-servers/tree/master/regions/Panama)
 Philippines | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Philippines)
-Poland | [5](https://github.com/Lars-/PIA-servers/tree/master/regions/Poland)
+Poland | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/Poland)
 Portugal | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Portugal)
 Qatar | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/Qatar)
 Romania | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Romania)
@@ -234,7 +234,7 @@ BE Streaming Optimized | [6](https://github.com/Lars-/PIA-servers/tree/master/re
 KR Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/KR%20Streaming%20Optimized)
 NZ Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/NZ%20Streaming%20Optimized)
 MX Streaming Optimized | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/MX%20Streaming%20Optimized)
-PL Streaming Optimized | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/PL%20Streaming%20Optimized)
+PL Streaming Optimized | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/PL%20Streaming%20Optimized)
 AR Streaming Optimized | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/AR%20Streaming%20Optimized)
 IL Streaming Optimized | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/IL%20Streaming%20Optimized)
 ZA Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/ZA%20Streaming%20Optimized)
