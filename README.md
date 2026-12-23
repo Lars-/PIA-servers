@@ -1,7 +1,7 @@
 # PIA Servers
 This repository contains an automatically updated list of all Private Internet Access servers.
 
-![Servers](https://img.shields.io/badge/servers-895-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--23%2005%3A01%20CET-brightgreen)
+![Servers](https://img.shields.io/badge/servers-894-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--23%2006%3A01%20CET-brightgreen)
 
 <a href="https://www.buymeacoffee.com/Lars-" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png" alt="Buy Me A Coffee" height="60" style="height: 60px !important;width: 217px !important;" ></a>
 
@@ -161,7 +161,7 @@ US Alaska | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Al
 US Arkansas | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Arkansas)
 US Baltimore | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Baltimore)
 US Connecticut | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Connecticut)
-US Honolulu | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Honolulu)
+US Honolulu | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Honolulu)
 US Idaho | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Idaho)
 US Indiana | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Indiana)
 US Iowa | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/US%20Iowa)
