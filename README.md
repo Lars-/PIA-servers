@@ -1,7 +1,7 @@
 # PIA Servers
 This repository contains an automatically updated list of all Private Internet Access servers.
 
-![Servers](https://img.shields.io/badge/servers-838-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27%2016%3A01%20CET-brightgreen)
+![Servers](https://img.shields.io/badge/servers-836-brightgreen) ![Last update](https://img.shields.io/badge/last%20update-2026--12--27%2017%3A01%20CET-brightgreen)
 
 <a href="https://www.buymeacoffee.com/Lars-" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-orange.png" alt="Buy Me A Coffee" height="60" style="height: 60px !important;width: 217px !important;" ></a>
 
@@ -135,7 +135,7 @@ AU Brisbane | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/AU%20
 Australia Streaming Optimized | [0](https://github.com/Lars-/PIA-servers/tree/master/regions/Australia%20Streaming%20Optimized)
 Bolivia | [6](https://github.com/Lars-/PIA-servers/tree/master/regions/Bolivia)
 Bosnia And Herzegovina | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Bosnia%20And%20Herzegovina)
-Chile | [5](https://github.com/Lars-/PIA-servers/tree/master/regions/Chile)
+Chile | [4](https://github.com/Lars-/PIA-servers/tree/master/regions/Chile)
 Colombia | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Colombia)
 Costa Rica | [6](https://github.com/Lars-/PIA-servers/tree/master/regions/Costa%20Rica)
 Croatia | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/Croatia)
@@ -243,7 +243,7 @@ LT Streaming Optimized | [0](https://github.com/Lars-/PIA-servers/tree/master/re
 PT Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/PT%20Streaming%20Optimized)
 TW Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/TW%20Streaming%20Optimized)
 SK Streaming Optimized | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/SK%20Streaming%20Optimized)
-CL Streaming Optimized | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/CL%20Streaming%20Optimized)
+CL Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/CL%20Streaming%20Optimized)
 LU Streaming Optimized | [2](https://github.com/Lars-/PIA-servers/tree/master/regions/LU%20Streaming%20Optimized)
 RS Streaming Optimized | [3](https://github.com/Lars-/PIA-servers/tree/master/regions/RS%20Streaming%20Optimized)
 RO Streaming Optimized | [1](https://github.com/Lars-/PIA-servers/tree/master/regions/RO%20Streaming%20Optimized)
